@@ -1,18 +1,18 @@
 {
  "user": "20YN04",
- "generated_at": "2026-12-03T07:22:25Z",
+ "generated_at": "2026-12-03T20:40:21Z",
  "range": {
   "from": "2025-11-30",
   "to": "2026-12-03"
  },
- "total": 17343,
- "current_streak": 88,
- "longest_streak": 88,
+ "total": 17428,
+ "current_streak": 89,
+ "longest_streak": 89,
  "best_day": {
   "date": "2026-09-28",
   "count": 465
  },
- "active_days": 308,
+ "active_days": 309,
  "months": {
   "2025-11": 4,
   "2025-12": 383,
@@ -27,7 +27,7 @@
   "2026-09": 3400,
   "2026-10": 4813,
   "2026-11": 3998,
-  "2026-12": 214
+  "2026-12": 299
  },
  "days": [
   {
@@ -1867,13 +1867,13 @@
   },
   {
    "date": "2026-12-02",
-   "count": 126,
+   "count": 159,
    "level": 2
   },
   {
    "date": "2026-12-03",
-   "count": 0,
-   "level": 0
+   "count": 52,
+   "level": 1
   }
  ]
 }
