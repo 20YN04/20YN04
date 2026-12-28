@@ -53,17 +53,12 @@ WORK = [
         ("Laravel · Livewire · Filament · PostgreSQL", "dim"),
         ("github.com/woutvanlommel/KotKompas", "dim"),
     ]),
-    ("Coeus", "private", "dim", [
-        ("white-label knowledge base", "ink"),
-        ("Local-first desktop app over your own docs. Cited answers, "
-         "swappable AI providers, offline.", "muted"),
-        ("Next.js · TypeScript · Tauri · RAG", "dim"),
-    ]),
-    ("Ynarchive", "in progress", "accent", [
-        ("studio site", "ink"),
-        ("Scroll-driven frontend. The home of my own builds and client work.",
-         "muted"),
-        ("Next.js · GSAP · Three.js", "dim"),
+    ("Ynarchive", "live", "accent", [
+        ("digital agency in Belgium: websites, web apps, custom software", "ink"),
+        ("Founded and led by Yentl Nerinckx. Full-bleed work reel on a WebGL "
+         "plane.", "muted"),
+        ("Next.js · GSAP · OGL · Cloudflare Workers", "dim"),
+        ("ynarchive.com", "dim"),
     ]),
 ]
 
